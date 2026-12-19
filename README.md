@@ -1,7 +1,7 @@
 # Simulação de Câncer
 
 Este projeto apresenta uma simulação interativa sobre o processo de surgimento, crescimento e evolução dos estágios do câncer. O objetivo é ilustrar visualmente como a doença se desenvolve ao longo do tempo, 
-utilizando dois exemplos práticos: **melanoma**, **câncer de mama** e o **processo celular**.
+utilizando três exemplos práticos: **processo celular**, **melanoma**, **câncer de mama**.
 
 🔗 **Acesse a simulação:** [geovanasilv.github.io/Simulacao_Cancer](https://geovanasilv.github.io/Simulacao_Cancer/)
 
@@ -12,6 +12,7 @@ utilizando dois exemplos práticos: **melanoma**, **câncer de mama** e o **proc
 A aplicação permite acompanhar de forma visual e educativa as etapas envolvidas na formação e progressão tumoral, facilitando a compreensão sobre as diferenças entre os estágios do câncer.
 
 ### Exemplos disponíveis
+- **processo celular:** simulação sobre processo celular.
 - **Melanoma:** simulação do surgimento e progressão do câncer de pele do tipo melanoma.
 - **Câncer de Mama:** simulação do desenvolvimento e estágios do câncer de mama.
 
